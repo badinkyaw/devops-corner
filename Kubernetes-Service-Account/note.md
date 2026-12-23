@@ -302,8 +302,8 @@ This is exactly what RBAC controls.
 ```bash
 kubectl create secret docker-registry dockerhub-secret \
   --docker-server=https://index.docker.io/v1/ \
-  --docker-username=learndevopsnow123 \
-  --docker-password=Tho@861998 \
+  --docker-username=badinkyaw \
+  --docker-password=SysteM@224 \
   -n serviceaccount-lab
 ```
 
@@ -348,7 +348,7 @@ spec:
   serviceAccountName: app-sa
   containers:
     - name: app
-      image: learndevopsnow123/python-flask-app:1.0
+      image: badinkyaw/python-flask-app:2.0
 ```
 
 Notice
